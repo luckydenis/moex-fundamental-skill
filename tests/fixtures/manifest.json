@@ -1,0 +1,12 @@
+{
+  "https://smart-lab.ru/q/shares_fundamental/": "ec62876e7431db195aced38de71e6a0499893ed9.bin",
+  "https://smart-lab.ru/q/SBER/dividend/": "11a69e3a01c731d0234182767ec7bf116e579362.bin",
+  "https://smart-lab.ru/q/LKOH/dividend/": "44e93bbe9920fdf680ba335f972766321d9b483c.bin",
+  "https://iss.moex.com/iss/securities/SBER.json?iss.meta=off": "4e0b314ad63cd43a2bdbe93ffb00f360f6ce3c05.bin",
+  "https://iss.moex.com/iss/securities/LKOH.json?iss.meta=off": "13f134a62ede049bfdade4ef5b3d969fd66b239f.bin",
+  "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/SBER.json?iss.meta=off&securities.columns=SECID,SHORTNAME,ISSUESIZE,PREVPRICE,FACEVALUE,DECIMALS&marketdata.columns=SECID,LAST,LCURRENTPRICE": "f38f6009234929e987e4a98c4b3f524549d0a4ee.bin",
+  "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/LKOH.json?iss.meta=off&securities.columns=SECID,SHORTNAME,ISSUESIZE,PREVPRICE,FACEVALUE,DECIMALS&marketdata.columns=SECID,LAST,LCURRENTPRICE": "ea644a02647cba1dcfbb829206c7b88bd747123e.bin",
+  "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/SBER/candles.json?from=2022-01-01&till=2023-12-31&interval=24&iss.meta=off": "6330a0140a2e7e87bef104f5a9da4098b66ee9a9.bin",
+  "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/LKOH/candles.json?from=2022-01-01&till=2023-12-31&interval=24&iss.meta=off": "4660be1fca509730f9eddcb684759db5c04d687c.bin",
+  "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities.json?iss.meta=off&securities.columns=SECID,SHORTNAME,ISSUESIZE,PREVPRICE": "3cffcd34afcc1f3d333f7a4b1d26aa4bfbf6e5c2.bin"
+}

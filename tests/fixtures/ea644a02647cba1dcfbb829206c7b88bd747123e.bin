@@ -1,0 +1,25 @@
+{
+"securities": {
+	"columns": ["SECID", "SHORTNAME", "ISSUESIZE", "PREVPRICE", "FACEVALUE", "DECIMALS"], 
+	"data": [
+		["LKOH", "ЛУКОЙЛ", 692865762, 5738, 0.025, 1]
+	]
+},
+"marketdata": {
+	"columns": ["SECID", "LAST", "LCURRENTPRICE"], 
+	"data": [
+		["LKOH", 5787, 5792]
+	]
+},
+"dataversion": {
+	"columns": ["data_version", "seqnum", "trade_date", "trade_session_date"], 
+	"data": [
+		[9037, 20261208110400, "2026-12-08", "2026-12-08"]
+	]
+},
+"marketdata_yields": {
+	"columns": ["boardid", "secid"], 
+	"data": [
+
+	]
+}}

@@ -1,0 +1,25 @@
+{
+"securities": {
+	"columns": ["SECID", "SHORTNAME", "ISSUESIZE", "PREVPRICE", "FACEVALUE", "DECIMALS"], 
+	"data": [
+		["SBER", "Сбербанк", 21586948000, 278, 3, 2]
+	]
+},
+"marketdata": {
+	"columns": ["SECID", "LAST", "LCURRENTPRICE"], 
+	"data": [
+		["SBER", 278.56, 278.88]
+	]
+},
+"dataversion": {
+	"columns": ["data_version", "seqnum", "trade_date", "trade_session_date"], 
+	"data": [
+		[9037, 20261208110400, "2026-12-08", "2026-12-08"]
+	]
+},
+"marketdata_yields": {
+	"columns": ["boardid", "secid"], 
+	"data": [
+
+	]
+}}
